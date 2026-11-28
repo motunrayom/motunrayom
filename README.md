@@ -22,4 +22,5 @@ https://www.linkedin.com/in/motunrayo-aderoju · ✉️ motunrayom.akinyele@gmai
 
 ### Currently
  Building an end-to-end energy data pipeline on AWS (S3 · Airflow · dbt · Redshift · Terraform)
+ 
  Microsoft Certified: Azure Data Engineer · First Class BSc Statistics
