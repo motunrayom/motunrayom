@@ -3,7 +3,7 @@
 **Data Engineer** with 6+ years of experience building ETL pipelines, enterprise data warehouses and automated reporting across **banking, telecoms, energy and consulting**. I like turning messy, scattered data into reliable pipelines that people actually use to make decisions.
 
 📍 Lagos, Nigeria (WAT, UTC+1) · Open to remote roles (UK / EU / EMEA hours)
-https://www.linkedin.com/in/motunrayo-aderoju · ✉️ motunrayom.akinyele@gmail.com
+· https://www.linkedin.com/in/motunrayo-aderoju · ✉️ motunrayom.akinyele@gmail.com
 
 ### What I've built
 -  **Energy (Daystar Power, a Shell company):** Python API ingestion and automated pipelines across **400+ solar and diesel sites**, saving **~21 hours a week** of manual work, with dashboards used by C-suite leadership
