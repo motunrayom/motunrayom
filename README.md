@@ -11,11 +11,11 @@ https://www.linkedin.com/in/motunrayo-aderoju · ✉️ motunrayom.akinyele@gmai
 -  **Telecoms (9mobile):** a customer churn prediction model that helped lift retention by **15%+**
 
 ### Tech
-**Languages:** SQL · Python · R · DAX
-**Data engineering:** ETL/ELT · Data modelling · SSIS · Talend · Airflow · dbt
-**Databases & cloud:** SQL Server · PostgreSQL · Oracle · MongoDB · Azure · AWS
-**Tooling:** Docker · Git · Terraform · Unix
-**BI:** Power BI · SSRS · Tableau
+-  **Languages:** SQL · Python · R · DAX
+-  **Data engineering:** ETL/ELT · Data modelling · SSIS · Talend · Airflow · dbt
+-  **Databases & cloud:** SQL Server · PostgreSQL · Oracle · MongoDB · Azure · AWS
+-  **Tooling:** Docker · Git · Terraform · Unix
+-  **BI:** Power BI · SSRS · Tableau
 
 ### Featured
 - [**Worker-Activity**](https://github.com/motunrayom/Worker-Activity): a vectorised pandas pipeline that scores workforce continuity from activity logs, with tests, a CLI, Docker and CI
